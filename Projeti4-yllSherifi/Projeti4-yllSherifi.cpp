@@ -22,7 +22,8 @@ int maxMes(student studenti[], int n) {
     for (int i = 1; i < n;i++) {
         if (studenti[i].nMes() > studenti[b].nMes())
             b = i;
-    }return b;
+    }
+    return b;
 }
 
 int main()
